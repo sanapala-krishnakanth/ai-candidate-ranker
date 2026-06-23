@@ -1,0 +1,15 @@
+embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+top_k_retrieval: 1000
+
+scoring_weights:
+  semantic: 0.35
+  skills_match: 0.35
+  experience_match: 0.15
+  behavioral_signals: 0.15
+
+jd_requirements:
+  min_years: 5
+  max_years: 9
+  must_have_skills: ["python", "embeddings", "retrieval", "vector database", "evaluation", "ranking"]
+  nice_to_have_skills: ["fine-tuning", "learning-to-rank", "distributed systems", "nlp"]
+  blacklisted_companies: ["tcs", "infosys", "wipro", "accenture", "cognizant", "capgemini"]
